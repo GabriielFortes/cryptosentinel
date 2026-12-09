@@ -1,0 +1,36 @@
+# .NET
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# IDE
+.idea/
+.vscode/
+
+# Bitcoin Core - Regtest
+bitcoin-regtest/regtest/blocks/
+bitcoin-regtest/regtest/chainstate/
+bitcoin-regtest/regtest/indexes/
+bitcoin-regtest/regtest/wallets/
+bitcoin-regtest/regtest/debug.log
+bitcoin-regtest/regtest/db.log
+bitcoin-regtest/regtest/peers.dat
+bitcoin-regtest/regtest/mempool.dat
+
+# Bitcoin Core configuration and credentials
+bitcoin-regtest/bitcoin.conf
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db

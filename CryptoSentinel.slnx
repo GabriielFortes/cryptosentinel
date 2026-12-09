@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CryptoSentinel.API/CryptoSentinel.API.csproj" />
+    <Project Path="src/CryptoSentinel.Application/CryptoSentinel.Application.csproj" />
+    <Project Path="src/CryptoSentinel.Domain/CryptoSentinel.Domain.csproj" />
+    <Project Path="src/CryptoSentinel.Infrastructure/CryptoSentinel.Infrastructure.csproj" />
+    <Project Path="src/CryptoSentinel.Worker/CryptoSentinel.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CryptoSentinel.IntegrationTests/CryptoSentinel.IntegrationTests.csproj" />
+  </Folder>
+  <Folder Name="/tests/CryptoSentinel.UnitTests/">
+    <Project Path="tests/CryptoSentinel.UnitTests/CryptoSentinel.UnitTests.csproj" />
+  </Folder>
+</Solution>
